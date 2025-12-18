@@ -1,0 +1,136 @@
+:root{
+    --seadan: hsl(31, 77%, 52%);
+    --suv: hsl(184, 100%, 22%);
+    --luxury: hsl(179, 100%, 13%);
+    --primary: hsla(0,0%,100%,0.75);
+    --secondary: hsl(0, 0%, 95%);
+}
+*{
+    padding: 0;
+    margin: 0;
+
+}
+html{
+    background-color: var(--secondary);
+}
+body{
+    font-family: 'Lexend Deca', sans-serif;
+    font-weight: 400;
+    font-size: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+main{
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+}
+.seadan{
+    background-color: var(--seadan);
+    border-radius: 10px 0px 0px 10px;
+}
+.suv{
+    background-color: var(--suv);
+}
+.luxury{
+    background-color: var(--luxury);
+    border-radius: 0px 10px 10px 0px;
+}
+main div{
+    height: 350px;
+    width: 210px;
+    padding: 40px;
+}
+h1{
+    margin:30px 0 30px;
+    color: var(--secondary);
+    font-family: "Big Shoulders",sans-serif;
+}
+p{
+    font-size: 15px;
+    padding-bottom: 75px;
+    color: var(--primary);
+}
+button{
+    border: none;
+    border-radius: 25px;
+    padding: 12px 25px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.seadan button{
+    background-color: var(--secondary);
+    color: var(--seadan);
+}
+.suv button{
+    background-color: var(--secondary);
+    color: var(--suv);
+}
+.luxury button{
+    background-color: var(--secondary);
+    color: var(--luxury);
+}
+.seadan button:hover{
+    background-color: hsl(31, 77%, 62%);
+    border: 2px solid var(--secondary);
+    color: var(--secondary);
+}
+.suv button:hover{
+    background-color: hsl(184, 100%, 32%);
+    border: 2px solid var(--secondary);
+    color: var(--secondary);
+}
+.luxury button:hover{
+    background-color: hsl(179, 100%, 23%);
+    border: 2px solid var(--secondary);
+    color: var(--secondary);
+}
+@media (max-width: 375px){
+    body{
+        flex-wrap: wrap;
+        margin: 80px 0px;
+    }
+    main{
+        flex-direction: column;
+    }
+    main div{
+        height: 275px;
+        width: 220px;
+        padding: 40px;
+    }
+    h1{
+        margin: 20px 0 20px;
+    }
+    p{
+        padding-bottom: 60px;
+        font-size: 12px;
+    }
+    .seadan{
+        border-radius: 10px 10px 0px 0px;
+    }
+    .luxury{
+        border-radius: 0px 0px 10px 10px;
+    }   
+
+}
+@media (min-width: 376px) and (max-width: 768px){
+    body{
+        margin: 80px 0px;
+        gap: 10px;
+    }
+    main{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap:10px
+    }
+    .seadan,.suv,.luxury{
+        border-radius: 10px;
+    }
+
+}
+
+.attribution { font-size: 11px; text-align: center; }
+.attribution a { color: hsl(228, 45%, 44%); }
